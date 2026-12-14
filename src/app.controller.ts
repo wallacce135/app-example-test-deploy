@@ -20,15 +20,6 @@ export class AppController {
     }
   }
 
-  @Get('/new-test')
-  getNewTest() {
-    return {
-      status: 'ok',
-      version: 'v1',
-      message: 'new new new test route',
-    }
-  }
-
   @Get('/health')
   getHealth() {
     return { status: 'ok' };
