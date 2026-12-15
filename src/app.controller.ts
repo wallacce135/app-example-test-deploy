@@ -20,6 +20,15 @@ export class AppController {
     }
   }
 
+  @Get('/test-prod')
+  getTestProd() {
+    return {
+      status: 'ok',
+      version: 'v1',
+      message: 'test prod route',
+    }
+  }
+
   @Get('/health')
   getHealth() {
     return { status: 'ok' };
